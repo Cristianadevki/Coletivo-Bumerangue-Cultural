@@ -139,7 +139,7 @@
       const assunto=document.querySelector('#assunto').value.trim()||'Contato pelo site';
       const mensagem=document.querySelector('#mensagem').value.trim();
       const destino=''; // INSIRA AQUI O E-MAIL OFICIAL DO COLETIVO
-      if(!destino){alert('Antes de publicar, configure o e-mail oficial do coletivo no código.');return;}
+      if(!destino){alert('configure o e-mail oficial do coletivo no código.');return;}
       const body=`Nome: ${nome}\nE-mail: ${email}\n\n${mensagem}`;
       window.location.href=`mailto:${destino}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(body)}`;
     });
